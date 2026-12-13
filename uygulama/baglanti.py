@@ -4,7 +4,7 @@ import mysql.connector
 def baglan():
     return mysql.connector.connect(
         host="localhost",
-        user="oya",
-        password="sifre123",
+        user="root",
+        password="Yanlisnmr13/",
         database="duygu_analizi"
     )
